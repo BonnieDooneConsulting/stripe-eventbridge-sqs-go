@@ -14,8 +14,8 @@ github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.15 h1:XKIkHY7yRHnTJrixMmcA1qIm3qe
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.15/go.mod h1:HqYW3gHCQl0tF6dO7kXgc0wFe1Yng0hgCEI7Xa3rK54=
 github.com/aws/aws-sdk-go-v2/service/dynamodb v1.74.4 h1:WPRGNX99Z2DVFJcG8p6/KG5P8XbJq5VixL7FrMJU/Ys=
 github.com/aws/aws-sdk-go-v2/service/dynamodb v1.74.4/go.mod h1:ec4RtDp4jxo2Ou6qtMt0IUsptR52l58LBV4dOGZ6iTE=
-github.com/aws/aws-sdk-go-v2/service/eventbridge v1.55.10 h1:DVdV+1lzwS1nVJAz9zJ+F7vVJJySl8ZD7HpM5d/ZPKI=
-github.com/aws/aws-sdk-go-v2/service/eventbridge v1.55.10/go.mod h1:JbJLZd7ABFzaZdW8IxRpUvi4ja8hyB19wAw8jIVM29s=
+github.com/aws/aws-sdk-go-v2/service/eventbridge v1.55.14 h1:bcDpBJmyhx1ifXrokQfGtG55BFC9NYxi9v0hykkvjek=
+github.com/aws/aws-sdk-go-v2/service/eventbridge v1.55.14/go.mod h1:OgZ93INyCy6piIxwwrKYujE/qSe075VvzDlESDNxvwE=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.27 h1:2jIfOe8ZuoStxOkRtVU45zxgvt/qeIRChhm2USOS6g8=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.27/go.mod h1:LpMjYa8iT3kMkAxsVCGfyXkBDOOKsziY6S2wSpEvY70=
 github.com/aws/aws-sdk-go-v2/service/internal/endpoint-discovery v1.13.15 h1:yrRzKPd6kGQCKxLVUeKvqYrc2Q0ushYU8tOXRnNyCXE=
